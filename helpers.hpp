@@ -24,3 +24,12 @@ void printVecVec(std::vector<std::vector<T>> vec){
     }
     std::cout<<"]\n";
 }
+
+template<typename T>
+void printLinkedList(T* head){
+    std::cout<<"\[ ";
+    while(head){
+        std::cout<<head->val<<", ";
+    }
+    std::cout<<"]\n";
+}
