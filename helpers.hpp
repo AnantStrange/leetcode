@@ -27,9 +27,11 @@ void printVecVec(std::vector<std::vector<T>> vec){
 
 template<typename T>
 void printLinkedList(T* head){
-    std::cout<<"\[ ";
+    // needs head->val! ;
+    std::cout<<"[ ";
     while(head){
         std::cout<<head->val<<", ";
+        head = head->next;
     }
     std::cout<<"]\n";
 }
